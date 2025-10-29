@@ -1,0 +1,68 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.log
+
+# ---- Virtual environments ----
+.env
+.venv
+env/
+venv/
+ENV/
+*.env
+*.yaml.lock
+environment.yml.lock
+
+# ---- IDE / Editors ----
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+
+# ---- Docker ----
+# Bỏ qua dữ liệu volume, logs, image build
+mysql_data/
+redis_data/
+*.pid
+*.tar
+*.bak
+
+# ---- Project-specific ----
+# Dữ liệu huấn luyện, model, cache
+/data/*
+!/data/.gitkeep
+
+/models/*
+!/models/.gitkeep
+
+/scripts/__pycache__/
+*.sqlite3
+
+# ---- Logs ----
+logs/
+*.log
+
+# ---- Others ----
+*.tmp
+*.swp
+*.bak
+
+# ---- Development-only files ----
+Dockerfile.dev
+docker-compose.dev.yml
+.env.dev
+*.local.yaml
+*.dev.json
+*.dev.cfg
